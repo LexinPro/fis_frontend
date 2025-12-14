@@ -1,0 +1,28 @@
+.auth_tab {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  height: 100%;
+  background-color: white;
+  font-family: 'Sansation', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 17px;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+}
+
+.auth_tab_active {
+  background-color: #2563EB;
+  color: white;
+}
+
+.auth_tab_inactive {
+  background: transparent;
+  color: #1E293B;
+}
+

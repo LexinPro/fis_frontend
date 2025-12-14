@@ -1,0 +1,19 @@
+.panel {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    background-color: #2563EB;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.panel_fulscreen {
+    width: 100vw;
+    transition: width 1s ease;
+}
+
+.panel_hidden {
+    width: 220px;
+    transition: width 1s ease;
+}

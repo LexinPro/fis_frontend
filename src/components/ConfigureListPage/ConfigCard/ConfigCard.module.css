@@ -1,0 +1,24 @@
+.config_card_names {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+}
+
+.config_card_system_name {
+    font-size: 14px;
+    color: #2563EB;
+}
+
+.config_card_second_name {
+    font-size: 18px;
+}
+
+.config_card_options {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+}

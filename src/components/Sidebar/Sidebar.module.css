@@ -1,0 +1,31 @@
+.sidebar {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    height: 100vh;
+    width: 220px;
+    padding: 10px 0px;
+}
+
+.sidebar_open {
+    left: 0;
+    transition: left 1s ease;
+}
+
+.sidebar_hidden {
+    left: -220px;
+    transition: left 1s ease;
+}
+
+.sidebar_top {
+    width: 100%;
+}
+
+.sidebar_bottom {
+    width: 100%;
+}

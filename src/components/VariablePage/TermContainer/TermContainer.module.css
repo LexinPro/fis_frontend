@@ -1,0 +1,104 @@
+.term_list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    margin-top: 10px;
+    padding: 10px 30px 0 0;
+
+    overflow-y: auto;
+    max-height: 100%;
+}
+
+
+.term_wrapper {
+    position: relative;
+    cursor: grab;
+}
+
+.drop_line_top,
+.drop_line_bottom {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: #2563EB;
+}
+
+.drop_line_top {
+    top: -4px;
+}
+
+.drop_line_bottom {
+    bottom: -4px;
+}
+
+/* ===== МОДАЛКА ===== */
+
+.modal_overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1300;
+}
+
+.modal {
+    font-family: 'Sansation', sans-serif;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    width: 400px;
+    text-align: center;
+}
+
+.modal_text {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #1E293B;
+}
+
+.modal_warning {
+    display: block;
+    margin-top: 8px;
+    font-size: 14px;
+    color: #FF0000;
+}
+
+.modal_buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.modal_cancel {
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    color: #1E293B;
+    border: 2px solid #2563EB;
+    width: 75px;
+    font-family: 'Sansation', sans-serif;
+}
+
+.modal_cancel:hover {
+    background-color: #d6e3fa;
+}
+
+.modal_confirm {
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #FF0000;
+    width: 75px;
+    background-color: #FFFFFF;
+    color: #FF0000;
+    cursor: pointer;
+    font-family: 'Sansation', sans-serif;
+}
+
+.modal_confirm:hover {
+    background-color: #ffc2c2;
+}

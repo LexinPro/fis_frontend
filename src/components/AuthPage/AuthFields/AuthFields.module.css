@@ -1,0 +1,6 @@
+.auth_fields {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+}

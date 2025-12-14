@@ -1,0 +1,21 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    border: 2px solid #2563EB;
+    border-radius: 25px;
+    padding: 12px;
+    color: #1E293B;
+    font-family: 'Sansation', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    background-color: #ECF3FF;
+    cursor: pointer;
+    height: 125px;
+}
+
+.card:hover {
+    background-color: #d6e3fa;
+}

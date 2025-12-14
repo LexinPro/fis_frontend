@@ -1,0 +1,65 @@
+.configure_page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 50px 50px 270px;
+    
+}
+
+.button_prev {
+    height: 35px;
+    width: 100px;
+    border: 1px solid #DADADA;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    color: #1E293B;
+    cursor: pointer;
+    font-family: 'Sansation', sans-serif;
+    position: absolute;
+    top: 65px;
+    left: 270px;
+    transition: background-color 0.2s ease;
+}
+
+.button_prev:hover {
+    background-color: #d6e3fa;
+    border: 2px solid #2563EB;
+    transition: background-color 0.2s ease;
+}
+
+.top_panel {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.tabs_container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.content_container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 25px;
+}
+
+/* ===== INFO MODAL ===== */
+
+.info_modal_content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.info_modal_text {
+    font-family: 'Sansation', sans-serif;
+    font-size: 16px;
+    text-align: center;
+    color: #1E293B;
+}

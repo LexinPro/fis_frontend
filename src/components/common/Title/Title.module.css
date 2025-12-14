@@ -1,0 +1,15 @@
+.title {
+    background-color: #2563EB;
+    position: sticky;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: 'Sansation', sans-serif;
+    font-style: normal;
+    font-weight: bold;
+    font-size: 32px;
+    padding: 10px 15px;
+    border-radius: 15px;
+    width: 310px;
+}

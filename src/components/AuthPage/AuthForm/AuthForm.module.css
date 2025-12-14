@@ -1,0 +1,24 @@
+.auth_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 400px;
+  height: 475px;
+  background-color: white;
+  border-radius: 35px;
+  padding: 45px 55px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.auth_container_show {
+  top: 50%;
+  transition: top 1s ease-in
+}
+
+.auth_container_hide {
+  top: -200%;
+  transition: top 1s ease-in
+}

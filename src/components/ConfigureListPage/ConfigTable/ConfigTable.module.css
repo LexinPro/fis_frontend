@@ -1,0 +1,7 @@
+.config_table {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    width: 100%;
+    padding: 30px 0px 0px 0px;
+}

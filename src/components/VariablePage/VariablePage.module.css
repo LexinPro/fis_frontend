@@ -1,0 +1,32 @@
+.variable_page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 50px 50px 270px;
+    overflow: hidden;
+    height: 100vh;
+    width: 100%;
+}
+
+
+.button_prev {
+    height: 35px;
+    width: 100px;
+    border: 1px solid #DADADA;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    color: #1E293B;
+    cursor: pointer;
+    font-family: 'Sansation', sans-serif;
+    position: absolute;
+    top: 65px;
+    left: 270px;
+    transition: background-color 0.2s ease;
+}
+
+.button_prev:hover {
+    background-color: #d6e3fa;
+    border: 2px solid #2563EB;
+    transition: background-color 0.2s ease;
+}
